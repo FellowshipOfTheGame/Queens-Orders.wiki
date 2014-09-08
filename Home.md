@@ -48,7 +48,7 @@ For now, there will be a single map. **_(need more details)_**
 The [Queen](Queen) player sends workers to collect resources, assign [Quests](Quests) to heroes, build the constructions and controls the army in an RTS way.
 
 * ## [Combat](Combat)
-There are [Melee](Combat Combat) and [Ranged](Combat Combat) types of combat. 
+There are [Melee](Combat#Melee) and [Ranged](Combat#Ranged) types of combat. 
 
 * ## Objective
 One team must progress to and destroy the enemy's Castle to win the match.
