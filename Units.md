@@ -1,0 +1,1 @@
+Units are the team's minions, they are controlled by an AI to do the Queen's orders.
