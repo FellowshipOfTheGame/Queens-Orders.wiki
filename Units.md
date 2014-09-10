@@ -1,1 +1,5 @@
+Units
+================================
+
 Units are the team's minions, they are controlled by an AI to do what the [Queen](Queen) orders.
+The available units for the first version are the [Worker](Worker), the [Warrior](Warrior) and the [Archer](Archer).
