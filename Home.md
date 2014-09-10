@@ -17,7 +17,7 @@ Players looking for a Real Time Strategy and Action mixture in a competitive gam
 # Gameplay
 
 * ## [Units](Units)
-  - [Worker](Worker) is the unity that collects [Resources](Resources). Spawns on the [Keep](Keep).
+  - [Worker](Worker) is the unit that collects [Resources](Resources). Spawns on the [Keep](Keep).
   - [Warrior](Warrior) is the melee fighter, equiped with sword and shield. Spanws at the [Barracks](Barracks).
   - [Archer](Archer) is the ranged fighter, equiped with a bow. Spawns at the [Archery](Archery).
 
