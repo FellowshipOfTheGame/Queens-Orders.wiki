@@ -1,4 +1,4 @@
-Worker (Unit)
+Worker (Minion)
 ================================
 
 Workers are [units](Units) that can be trained at any [keep](Keep) owned by it's team by the cost of 50 [gold](Gold).
