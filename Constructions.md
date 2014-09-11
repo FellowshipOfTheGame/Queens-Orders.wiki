@@ -2,14 +2,14 @@ Constructions
 ===
 
 
-## Hit Points
+# Hit Points
 Every construction has some amount of Hit Points (HP) that represents the damage it can take before ruining. The construction's HP depends on the type of construction.
 
-### Fixing
+##  Fixing
 A damaged construction can be fixed by a [worker](Worker), but it will cost an amount of the original cost of construction, and that amount will depend on the HP lost.
 
 
-## Building
+# Building
 All constructions can be built up by a worker except for the [Castle's Keep](Keep#Castle), which is unique for a [team](Teams) and is already built when the game starts.
 
 The [resources](Resources) of the construction are paid when the [Queen](Queen) makes it's blueprint, but a construction will only be built by a [Worker](Worker).
