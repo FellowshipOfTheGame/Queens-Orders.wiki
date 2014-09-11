@@ -3,7 +3,7 @@ Outpost
 
 An outpost is an important strategic point to be conquered in a game, since it is a weaker version of the Castle, in a more advanced position.
 
-An outpost is a [construction](Constructions) that can't be built. They always spawn symmetrically divided on the map. 
+An outpost is a [construction](Constructions) that can't be built. They are always organized symmetrically on the map. 
 
 As the game begins, there's nothing built on the Outposts and so they don't belong to any [team](Team).
 While an outpost is team-less, anyone can conquer it by building it's [keep](Keep).
