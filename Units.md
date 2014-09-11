@@ -5,4 +5,4 @@ Units are the team's minions, they are controlled by an AI to do what the [Queen
 
 The available units for the first version are the [Worker](Worker), the [Warrior](Warrior) and the [Archer](Archer).
 
-Units can be trained in certain [Constructions](Constructions) at the cost of some [Resources](Resources).
+Units can be trained in certain [Constructions](Constructions) at the cost of some [Resources](Resources), these depends on the unit type.
