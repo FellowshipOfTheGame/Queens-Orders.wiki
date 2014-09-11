@@ -7,3 +7,5 @@ A worker can collect [resources](Resources) if told so by it's [Queen](Queen). I
 
 A worker can also build [constructions](Constructions) that have been blueprinted by it's [Queen](Queen). The [resources](Resources) of the [construction](Constructions) are paid when the [Queen](Queen) makes it's blueprint, but a [construction](Constructions) will only be built by a Worker.
 The following [constructions](Constructions) can be built this way: [Keep](Keep), [Archery](Archery), [Barracks](Barracks), [Tower](Tower) and [Mines](Mines).
+
+A worker can also fix a damaged [construction](Constructions) by the cost of some amount of [resources](Resources).
