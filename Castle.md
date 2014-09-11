@@ -1,0 +1,8 @@
+Castle
+===
+
+The castle is the [Team's](Teams) base.
+
+A castle is a [construction](Constructions) that can't be built. It spawns with the map and there's only one per [team](Team).
+
+There are four regular [building spots](Constructions##Building Spot) on a castle.
