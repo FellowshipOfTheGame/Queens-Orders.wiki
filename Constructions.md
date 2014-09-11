@@ -2,7 +2,7 @@ Constructions
 ===
 
 Every construction has some amount of Hit Points (HP) that represents the damage it can take before ruining. The construction's HP depends on the type of construction.
-A damaged construction can be fixed by a [worker](Worker), but it will cost a part of the amount of [resources](Resources) it had cost to build, and that part will depend on the HP lost.
+A damaged construction can be fixed by a [worker](Worker), but it will cost an amount of the original cost of construction, and that amount will depend on the HP lost.
 
 All constructions can be built up by a worker except for the [Castle's Keep](Keep#Castle), which is unique for a [team](Teams) and is already built when the game starts.
 
