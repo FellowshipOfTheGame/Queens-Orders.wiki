@@ -9,5 +9,5 @@ There must always be two Queens in a game for it to continue, one for each team.
  - Give orders to minion [units](Units);
  - Give quests to [Hero Units](Heroes);
  - Pay for the training of minion [units](Units);
- - Pay to fasten the respawn of [Hero Units](Heroes);
+ - Pay to fasten the re-spawn of [Hero Units](Heroes);
  - Pay to blueprint a [Construction](Constructions);
