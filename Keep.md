@@ -16,4 +16,4 @@ This Keep gives the team 25 [population](Population).
 ## Outpost
 The Outpost's Keep is the [construction](Constructions) of the [Outpost](Outpost) that indicates that the [team](Team) has the outpost and can build on it.
 
-This Keep gives the team 10 [population](Population).
+This Keep gives the team 10 [population](Population) and costs 500 [stones](Stone) and 100 [woods](Wood) to be built.
