@@ -20,4 +20,5 @@ A construction can only be built on a building spot. There are certain spots for
 
 A [mine](Mines) can only be built where there's a natural mine in the map.
 A [tower](Tower) can be built on a castle wall or on a ruined tower on the map.
-The rest of the constructions that can be built, can all be built on the regular spots at the Castle or the Outpost.
+A [keep](Keep) can only be built on an [outpost](Outpost).
+The rest of the constructions that can be built, can all be built on the regular spots at the [castle](Castle) or the [outpost](Outpost).
