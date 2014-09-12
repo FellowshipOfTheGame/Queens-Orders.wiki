@@ -2,6 +2,7 @@ Mines
 ===
 
 Mines are [constructions](Constructions) used by workers to collect [Stone](Stone) or [Gold](Gold).
+
 A mine can be built by the cost of 100 [wood](Wood).
 
 The Mines have 100 [Hit Points](Constructions#Hit Points).
