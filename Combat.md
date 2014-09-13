@@ -17,10 +17,10 @@ The [minion worker](Worker) can't combat.
 The combat for a [hero](Heroes) is similar to the "hack and slash" style.
 
 ## [Warrior](Hero Warrior)
-The Warrior is able to make combos with his sword or defend with his shield.
+The [Warrior](Hero Warrior) is able to make combos with his sword or defend with his shield.
 
 ## [Archer](Hero Archer)
-The Archer is able to aim and shoot his arrows.
+The [Archer](Hero Archer) is able to aim and shoot his arrows.
 
 ## [Worker](Hero Worker)
-The worker can only attack single hits with his axe.
+The [Worker](Hero Worker) can only attack single hits with his axe.
