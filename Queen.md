@@ -1,7 +1,7 @@
 Queen
 ===
 
-The Queen is the most important player in a game. She is the leader and strategist of the team, as she will see the game from above like a Real-Time Strategy player and spawn/control every minion [unit](Units) of the team.
+The Queen is the most important player in a game. She is the leader and strategist of the [team](Team), as she will see the game from above like a Real-Time Strategy player and spawn/control every minion [unit](Units) of the [team](Team).
 
 She will as well be able to give orders to other player [heroes](Heroes), but they will receive them as a [quest](Quests) and decide for themselves to take them or not.
 
