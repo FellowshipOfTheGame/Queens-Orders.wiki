@@ -21,15 +21,15 @@ Players looking for a Real Time Strategy and Action mixture in a competitive gam
   - [Warrior](Warrior) is the melee fighter, equiped with sword and shield. Spanws at the [Barracks](Barracks).
   - [Archer](Archer) is the ranged fighter, equiped with a bow. Spawns at the [Archery](Archery).
 
-* ## Map
-For now, there will be a single map.
-This map will have two [Castles](Castle), four [Outposts](Outpost) and many [Resources](Resources), all symmetrically distributed.
-
 * ## [Heroes](Heroes)
   - [Queen](Queen) is the strategy player.
   - [Hero Worker](Hero Worker) has an axe to attack enemies, is weaker than other heroes but can also collect resources.
   - [Hero Warrior](Hero Warrior) is the strongest melee hero.
   - [Hero Archer](Hero Archer) is the only ranged hero. 
+
+* ## Map
+For now, there will be a single map.
+This map will have two [Castles](Castle), four [Outposts](Outpost) and many [Resources](Resources), all symmetrically distributed.
 
 * ## [Constructions](Constructions)
  - [Castle](Castle) is the [Team's](Teams) base, has the slots for building every construction except for the [Mines](Mines).
