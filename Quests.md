@@ -16,7 +16,7 @@ the hero has to choose to change quest or not.
 # List of Quests
 
 ## [Worker Hero](Hero Worker)
-* Collect a specific [resource](Resources) type;
+* Collect a specific [resource](Resources) type on a specific tree/mine;
 * Build a specific [Construction](Constructions) on a specific [Building Spot](Constructions#Building Spot);
 * Repair a specific [Construction](Constructions);
 
