@@ -13,7 +13,7 @@ This kind of spawn won't cost [resources](Resources) but it will take some time 
 It is optional for the [Queen](Queen) to pay some [resources](Resources) to fasten the re-spawn of a Hero.
 
 ## Quest
-A hero can be given a [quest](Quests) by it's Queen if she tries to give him an order. The hero's player then will have to decide whether to do or not this quest. If the Hero completes a quest, he will receive experience points for doing so.
+A hero can be given a [quest](Quests) by it's Queen if she tries to give him an order. The hero's player then will be able to decide whether to do or not this quest. If the Hero completes a quest, he will receive experience points for doing so.
 
 ### Level
 By accumulating experience points, the hero will eventually level up, witch means that he will get more efficient in everything he does.
