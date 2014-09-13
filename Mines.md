@@ -11,6 +11,8 @@ A mine can only be built where there's either a [stone deposit](Stone Deposit) o
 
 ## Stone Mine
 If a mine is built over a [stone deposit](Stone Deposit) then [stone resource](Stone) can be extracted from it.
+Stone never ends on a Stone Mine.
 
 ## Gold Mine
 If a mine is built over a [gold deposit](Gold Deposit) then [gold resource](Gold) can be extracted from it.
+Gold never ends on a Gold Mine.
