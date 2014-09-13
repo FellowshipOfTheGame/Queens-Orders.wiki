@@ -6,4 +6,4 @@ The Hero Worker spawns on [keeps](Keep) and has the ability to gather [resources
 
 A Hero Worker will only be able to repair buildings if he has a [quest](Quests) to do so.
 
-Besides that, a Hero Worker can enter [melee combat](Combat#Melee) with his Axe, but he's not as good with that as a [Hero Warrior](Hero Warrior).
+Besides that, a Hero Worker can enter melee combat with his Axe, but he's not as good with that as a [Hero Warrior](Hero Warrior).
