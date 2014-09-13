@@ -11,7 +11,7 @@ Wood must be payed to train the following [Units](Units):
 * [Archer](Archer);
 
 ## [Constructions](Constructions)
-Wood must be payed to train the following [Constructions](Constructions):
+Wood must be payed to build the following [Constructions](Constructions):
 * [Keep](Keep);
 * [Archery](Archery);
 * [Barracks](Barracks);
