@@ -6,7 +6,7 @@ There are three kinds of resources in the game:
 *  [Stone](Stone);
 *  [Gold](Gold);
 
-Every resource can be collected from the enviroment by a [Worker](Worker) or a [Hero Worker](Hero Worker) for his [team](Team).
+Every resource can be collected from the environment by a [Worker](Worker) or a [Hero Worker](Hero Worker) for his [team](Team).
 
 [Stone](Stone) and [gold](Gold) are infinite resources that can be collected from [mines](Mines).
 
