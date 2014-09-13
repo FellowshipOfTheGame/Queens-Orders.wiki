@@ -19,5 +19,5 @@ The rest of the constructions that can be built, can all be built on the regular
 # Hit Points
 Every construction has some amount of Hit Points (HP) that represents the damage it can take before ruining. The construction's HP depends on the type of construction.
 
-##  Fixing
-A damaged construction can be fixed by a [worker](Worker), but it will cost an amount of the original cost of construction, and that amount will depend on the HP lost.
+##  Repairing
+A damaged construction can be repaired by a [worker](Worker), but it will cost an amount of the original cost of construction, and that amount will depend on the HP lost.
