@@ -23,7 +23,7 @@ Players looking for a Real Time Strategy and Action mixture in a competitive gam
 * ## [Units](Units)
   - [Worker](Worker) is the unit that collects [Resources](Resources). Spawns on the [Keep](Keep).
   - [Warrior](Warrior) is the melee fighter, equiped with sword and shield. Spanws at the [Barracks](Barracks).
-  - [Archer](Archer) is the ranged fighter, equiped with a bow. Spawns at the [Archery](Archery).
+  - [Archer](Archer) is the ranged fighter, equiped with a bow. Spawns at the [Archery Range](Archery Range).
 
 * ## [Heroes](Heroes)
   - [Queen](Queen) is the strategy player.
@@ -39,7 +39,7 @@ This map will have two [Castles](Castle), four [Outposts](Outpost) and many [Res
  - [Castle](Castle) is the [Team's](Teams) base, has the slots for building every construction except for the [Mines](Mines).
  - [Outpost](Outpost) a weaker version of the Castle, in a more advanced position. 
  - [Keep](Keep) is the main construction of Castles and Outposts, the team loses when it's Keep is destroyed. 
- - [Archery](Archery) is the spawn for the [Archer](Archer) and [Hero Archer](Hero Archer).
+ - [Archery Range](Archery Range) is the spawn for the [Archer](Archer) and [Hero Archer](Hero Archer).
  - [Barracks](Barracks) are the spawn for the [Warrior](Warrior) and [Hero Warrior](Hero Warrior).
  - [Tower](Tower) places it's units on an advantage point.
  - [Mines](Mines) are used to collect [Stone](Stone) or [Gold](Gold).
