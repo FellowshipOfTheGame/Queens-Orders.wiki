@@ -16,7 +16,6 @@ Players looking for a Real Time Strategy and Action mixture in a competitive gam
 
 # Game Flow
 
-
 -----------------------------------------------------------------------------------
 
 # Gameplay
@@ -69,11 +68,6 @@ _Handcrafted fantasy_ (Close to [Diablo III]?).
  **_(need more details)_**
 
 -------------------------------------------
-
-# Artificial Intelligence
- **_(needs looking up)_**
-
--------------------------------------------
 # Ideas for next versions
  - **Change the Queen** vote system.
  - **Upgrade trees** for units and constructions.
@@ -82,4 +76,5 @@ _Handcrafted fantasy_ (Close to [Diablo III]?).
  - **Siege weapons for towers**.
  - **Rogue** unit and hero, who has stealth abilities. Spawns at the Market.
  - **Mage** unit and hero, who has magical abilities. Spawns at the Library.
+
 [Diablo III]:http://us.battle.net/d3/en/media/artwork/
