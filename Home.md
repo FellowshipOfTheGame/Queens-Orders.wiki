@@ -14,6 +14,11 @@ Players looking for a Real Time Strategy and Action mixture in a competitive gam
 
 -----------------------------------------------------------------------------------
 
+# Game Flow
+
+
+-----------------------------------------------------------------------------------
+
 # Gameplay
 
 * ## [Units](Units)
