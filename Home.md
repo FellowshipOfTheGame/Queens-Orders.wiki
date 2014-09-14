@@ -65,7 +65,7 @@ One team must progress to and destroy the enemy's Castle to win the match.
 _Handcrafted fantasy_ (Close to [Diablo III]?).
 
 * ## Menus
- **_(need more details)_**
+The HUD looks like old scrolls.
 
 -------------------------------------------
 # Ideas for next versions
