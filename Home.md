@@ -1,10 +1,6 @@
-War Game (Game Design Document)
+Queen's Orders
 ================================
-
 An asymetric multiplayer game where one player is the [Queen](Queen), who commands it's army and workers, builds constructions and assigns [Quests](Quests) to friendly [Heroes](Heroes) like an Real Time Strategy game, while it's teammates plays as any of the other Heroes, in a 3rd person combat system.
-
-* ## Name Suggestions
- - Queen's Orders
 
 * ## Genre
 Asymetric competitive multiplayer game. Somewhere between Strategy and Combat genres.
