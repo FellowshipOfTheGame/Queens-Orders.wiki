@@ -9,3 +9,5 @@ A worker can also build [constructions](Constructions) that have been blueprinte
 The following [constructions](Constructions) can be built this way: [Keep](Keep), [Archery](Archery), [Barracks](Barracks), [Tower](Tower) and [Mines](Mines).
 
 A worker can also repair a damaged [construction](Constructions) by the cost of some amount of [resources](Resources).
+
+A minion worker can't damage other [Units](Units), but it can damage [Constructions](Constructions).
