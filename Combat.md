@@ -23,4 +23,4 @@ The [Warrior](Hero Warrior) is able to make combos with his sword or defend with
 The [Archer](Hero Archer) is able to aim and shoot his arrows.
 
 ## [Worker](Hero Worker)
-The [Worker](Hero Worker) can only attack single hits with his axe.
+A [Worker](Hero Worker) who is in combat with a [unit](Units) can only attack single hits with his axe. The [Worker](Hero Worker) can also hit [constructions](Constructions) with his building hammer, dealing considerable damage.
