@@ -11,7 +11,7 @@ A [minion warrior](Warrior) ordered to attack something will move until the targ
 A [minion archer](Archer) ordered to attack something will move until the target is in range of attack (ranged) and do single shots always with the same delay and doing the same damage until the target is destroyed or the minion dies.
 
 ## [Worker](Worker)
-The [minion worker](Worker) can't combat.
+The [minion worker](Worker) can't fight other [units](Units), but it is the only unit that can deal damage to constructions.
 
 # [Heroes](Heroes)
 The combat for a [hero](Heroes) is similar to the "hack and slash" style.
