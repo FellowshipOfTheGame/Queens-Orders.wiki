@@ -1,12 +1,12 @@
 Queen's Orders
 ================================
-An asymetric multiplayer game where one player is the [Queen](Queen), who commands it's army and workers, builds constructions and assigns [Quests](Quests) to friendly [Heroes](Heroes) like an Real Time Strategy game, while it's teammates plays as any of the other Heroes, in a 3rd person combat system.
+An asymetric multiplayer game where one player is the [Queen](Queen), who commands it's army and workers, builds constructions and assigns [Quests](Quests) to friendly [Heroes](Heroes) like a Real Time Strategy game, while it's teammates plays as any of the other Heroes, in a 3rd person combat system.
 
 * ## Genre
-Asymetric competitive multiplayer game. Somewhere between Strategy and Combat genres.
+Asymetric cooperative multiplayer game. Somewhere between Strategy and Combat genres.
 
 * ## Target Audience
-Players looking for a Real Time Strategy and Action mixture in a competitive game.
+Players looking for a Real Time Strategy and Action mixture in a cooperative game.
 
 -----------------------------------------------------------------------------------
 
@@ -52,7 +52,7 @@ The [Queen](Queen) player sends workers to collect resources, assign [Quests](Qu
 There are Melee and Ranged types of combat. 
 
 * ## Objective
-One team must progress to and destroy the enemy's Castle to win the match.
+One team must progress to and destroy the enemy's Castle and win the match.
 
 -----------------------------------------
 
