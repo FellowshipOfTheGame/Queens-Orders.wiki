@@ -49,7 +49,7 @@ This map will have two [Castles](Castle), four [Outposts](Outpost) and many [Res
 The [Queen](Queen) player sends workers to collect resources, assign [Quests](Quests) to heroes, build the constructions and controls the army in an RTS way.
 
 * ## [Combat](Combat)
-There are Melee and Ranged types of combat. 
+When a unit attacks or is attacked it enters combat mode. While in combat mode, the unit's movement is slightly changed. Running causes the combat mode to end.  
 
 * ## Objective
 One team must progress to and destroy the enemy's Castle and win the match.
