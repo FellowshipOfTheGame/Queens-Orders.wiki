@@ -9,16 +9,16 @@ While in combat, the unit's looking direction is not defined by it's movement di
 Another difference is that the unit's movement is discretized while in this mode, so when the unit walks, it will actualy jump to that direction. These leap creates the mechanic of evading while in combat.
 
 ###Warrior
-A warrior unit in combat is able to: charge his sword attack, raise his shield for defence or leap for evasion.
+A warrior (either [Hero] (Hero Warrior) or [Minion] (Warrior)) unit in combat is able to: charge his sword attack, raise his shield for defence or leap for evasion.
 
-There are two tipes of sword attack: fast or strong. The tipe of attack is defined by how long the unit charged it. If it was charged too little, then it is a fast weak attack. If it was charged enough, then it is a slow strong attack.
+There are two types of sword attack: fast or strong. The type of attack is defined by how long the unit charged it. If it was charged too little, then it is a fast weak attack. If it was charged enough, then it is a slow strong attack.
 
 A strong attack can break the target's defence.
 Any attack can break the target's attack charge.
 A unit can have his defense up while charging his attack, but when his attack s released, his defense is lowered.
 Two attacks brandished at the same time by enemies can cancel if they are of the same type. Otherwise, the strong attack cancels the weak without being canceled.
 
-##Control states
+##Control States
 The other control states of a unit are walking and running.
 
 ### Walking
